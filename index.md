@@ -9,7 +9,7 @@ Done Gate has three parts. Two work right after install. The third, the gate on 
 | Block the Done transition when a criterion still needs a fix | **Add one rule (steps below)** |
 
 ## 1. Install
-Install Done Gate for Jira from the Atlassian Marketplace (listing under review). It asks for read access only: Jira work items, Confluence pages, and the pull requests and deployments linked to a work item (through Teamwork Graph). It changes nothing and stores nothing.
+Install Done Gate for Jira with its installation link, then pick your Jira site and approve. It asks for read access only: Jira work items, Confluence pages, and the pull requests and deployments linked to a work item (through Teamwork Graph). It changes nothing and stores nothing.
 
 Optional: for pull requests to count as evidence, connect your code host to Jira first (for GitHub, install the GitHub for Atlassian app and pick the repositories). Without it, Done Gate still works from sub-tasks, links and Confluence pages.
 
