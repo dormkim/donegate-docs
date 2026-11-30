@@ -9,7 +9,9 @@ Done Gate has three parts. Two work right after install. The third, the gate on 
 | Block the Done transition when a criterion still needs a fix | **Add one rule (steps below)** |
 
 ## 1. Install
-Install Done Gate for Jira from the Atlassian Marketplace (listing under review). It asks for read access only: Jira work items and Confluence pages. It changes nothing and stores nothing.
+Install Done Gate for Jira from the Atlassian Marketplace (listing under review). It asks for read access only: Jira work items, Confluence pages, and the pull requests and deployments linked to a work item (through Teamwork Graph). It changes nothing and stores nothing.
+
+Optional: for pull requests to count as evidence, connect your code host to Jira first (for GitHub, install the GitHub for Atlassian app and pick the repositories). Without it, Done Gate still works from sub-tasks, links and Confluence pages.
 
 ## 2. Add the Done Gate rule to your workflow (project admin)
 1. **Project settings → Workflows → Edit workflow** (pencil on the workflow your stories use).
@@ -25,7 +27,7 @@ To turn the gate off, open the same rule's **…** menu and remove it. The Rovo 
 
 ## 3. What the gate reads
 - **Acceptance criteria**: a field named *Acceptance criteria*, *AC* or *Definition of done*, or a description section headed by one of those (or *Done when*), written as a bullet or checkbox list.
-- **Evidence**: sub-tasks, issue links of the types *implements / is implemented by*, *tests / is tested by*, *completes / is completed by* and *blocks / is blocked by*, and Confluence pages linked to the work item. Other link types such as "relates to" can show open work but never prove a criterion.
+- **Evidence**: pull requests linked to the work item (read through Teamwork Graph; merged proves, open or draft needs a fix), sub-tasks, issue links of the types *implements / is implemented by*, *tests / is tested by*, *completes / is completed by* and *blocks / is blocked by*, and Confluence pages linked to the work item. Other link types such as "relates to" can show open work but never prove a criterion.
 - **Verdicts**: PASS (done work proves it), FIX (the evidence shows it is not done), CHECK (no proof found; a person confirms). Only FIX, and a story or epic with no criteria, block Done. CHECK never blocks.
 - **Who must have criteria**: stories and epics (anything at hierarchy level 1 or above). Plain tasks and sub-tasks without criteria pass through.
 

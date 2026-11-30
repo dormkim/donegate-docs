@@ -1,6 +1,6 @@
 # Done Gate for Jira: Privacy Policy
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 Done Gate for Jira ("the app") is a free Atlassian Forge app. This policy explains what data the app reads, what it keeps, and who to contact.
 
@@ -8,7 +8,8 @@ Done Gate for Jira ("the app") is a free Atlassian Forge app. This policy explai
 When someone asks the Rovo agent, opens the Done Gate panel, or moves a work item through a transition that has the Done Gate validator, the app reads, from your own Atlassian site and with the permissions you granted at install:
 - the work item's summary, description and acceptance-criteria fields;
 - its sub-tasks, issue links and remote links (keys, titles, link types and statuses);
-- the text of Confluence pages linked from the work item.
+- the text of Confluence pages linked from the work item;
+- through Atlassian's Teamwork Graph API, the pull requests and deployments linked to the work item (titles, statuses, links), as the signed-in user.
 
 It uses this data only to compute a verdict for each acceptance criterion and to show that verdict.
 
